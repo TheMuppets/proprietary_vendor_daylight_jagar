@@ -408,7 +408,6 @@ PRODUCT_PACKAGES += \
     libnpagent_server \
     libtrm \
     libvpu \
-    libwifi-hal-mtk \
     vendor.inoco.hardware.hall@1.0 \
     vendor.inoco.hardware.pogo@1.0 \
     vendor.inoco.hardware.touch@1.0 \
