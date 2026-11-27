@@ -354,6 +354,7 @@ PRODUCT_PACKAGES += \
     libMtkOmxApeDec \
     libMtkOmxGsmDec \
     libMtkOmxMp3Dec \
+    libalsautils-v31 \
     libapmonitor_vendor \
     libh264dec_customize \
     libh264dec_sa.ca7 \

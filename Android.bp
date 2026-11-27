@@ -7955,7 +7955,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libalsautils",
+                "libalsautils-v31",
                 "libhardware_legacy",
                 "libhardware",
                 "libaudioutils",
@@ -8146,6 +8146,34 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libmp3dec_mtk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libalsautils-v31",
+    owner: "daylight",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libalsautils-v31.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libaudioutils",
+                "libtinyalsa",
                 "libc++",
                 "libc",
                 "libm",
