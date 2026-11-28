@@ -190,7 +190,10 @@ PRODUCT_PACKAGES += \
     libMEOW_trace \
     android.hardware.audio@6.0-impl-mediatek \
     android.hardware.audio@7.0-impl-mediatek \
+    android.hardware.graphics.allocator@4.0-impl-mediatek \
+    android.hardware.graphics.mapper@4.0-impl-mediatek \
     audio.r_submix.mediatek \
+    gralloc.common \
     gralloc.default \
     sound_trigger.primary.default \
     thermal_hal \
@@ -376,13 +379,10 @@ PRODUCT_PACKAGES += \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
     android.hardware.sensors@2.X-subhal-mediatek \
     android.hardware.thermal@2.0-impl \
     audio.primary.mediatek \
     gatekeeper.default \
-    gralloc.common \
     hwcomposer.mtk_common \
     sensors.mt6789 \
     vendor.mediatek.hardware.pq@2.15-impl \
